@@ -23,8 +23,8 @@ Hotkey("Alt & C",  (*) => RepeatAbility1(2 * 60 * 1000))    ; Alt + C           
 Hotkey("Alt & D",  (*) => RepeatAbility2(7200))             ; Alt + D
 Hotkey("^!LButton", (*) => RepeatClick())                   ; Ctrl + Alt + Left Click
 
-DiscordPing := "<@251458435554607114>"                      ; You can change this to @everyone if nobody else has access to your log channel
-DiscordWebhookURL := "https://discord.com/api/webhooks/1517569283079798876/b6aQ4PlSFXv02pCU-3dUXQbLggp2CgnlKBifQnrB3ATy4xBzSO16_wnYTPDycprGoAh-"
+DiscordPing := "<@YourUserID>"                              ; You can change this to @everyone if nobody else has access to your log channel
+DiscordWebhookURL := "https://discord.com/api/webhooks/..." ; Make your own webhook and replace this URL
 
 ; Path to your DDS.log. The settings below should usually not need to be changed
 LogPath := "C:\Users\" A_UserName "\AppData\Local\DDS\Saved\Logs\DDS.log"
